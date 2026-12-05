@@ -1,10 +1,12 @@
 # Light and glass
 
-**Last updated:** October 21, 2026
+**Last updated:** December 5, 2026
 
-One page for the light and the glass: when a component is see-through, when it is Solid with a glass edge, where the light comes from, how bright it is. Decided as D70 on Oct 20, 2026, from a draft Sharon reviewed in two rounds ([the saved review page](../blob/main/docs/references/light-and-glass-rules/index.html), with pictures). It gathers D57 to D64 and D69 and replaces the "only on art" part of D64.
+One page for the light and the glass: when a component is see-through, when it is Solid with a glass edge, where the light comes from, how bright it is. Decided as D70 on Oct 20, 2026, from a draft Sharon reviewed in two rounds ([the saved review page](../blob/main/docs/references/light-and-glass-rules/index.html), with pictures). It gathers D57 to D64 and D69, replaces the "only on art" part of D64, and adds D86.
 
-Rules 2, 4, 6, 7 and 8 describe where the code goes. Today glass is still see-through only on art, and five components have no Glass switch. The cursor light is dark-mode only, and the light on a plain page is white. Each becomes its own pull request.
+Where the code stands (checked Dec 5, 2026): rule 2 is built, so glass is see-through on art and on a plain page alike. Select and Checkbox still have no Glass switch (rule 4). Rules 6, 7 and 8 weren't checked in this update.
+
+**The only placement rule is never glass on glass.** Glass is never limited to art or to certain pages. When glass text fails contrast, the fix is to pick the other glass (rule 10), never to keep glass off a background.
 
 ## The rules
 
@@ -20,6 +22,7 @@ Rules 2, 4, 6, 7 and 8 describe where the code goes. Today glass is still see-th
 7. **Each product has a visible source for its light. The Orb is the light wherever a person moves it.** At rest the light is the product's own source: the centre of Spotlight's wheel, Sunrise's Let's chat orb, and Fireside's logo. Fireside's glows with the warmer Fireside light and draws no orb. The source is dim by day and bright at night. The Orb is that same light the moment a person moves it: dragged in Storybook's glass stories, playgrounds and Try it out windows, and following the pointer on any product page when the setting is Follow. Then every surface answers the moving light instead of the resting source.
 8. **The light takes its color from what it falls on.** A lamp on a white wall shows as the wall's own color made brighter, so the light is never a white picture laid on top. On art it brightens the pattern it falls on (D59). On a plain page it takes only the page's own tint and shows through strength and falloff: the rims it hits go brighter, the shadows it casts fall away from it, and nothing turns the theme's color. That is what makes it show on a white Spotlight page instead of vanishing. Two mocks that tinted the light with the theme's red read as "a light bulb with a filter" and were dropped.
 9. **Every component near the light reacts the same way, whatever the source.** Whether the light is the product's resting source, the time of day, the cursor or a dragged Orb, every surface near it lights the same way from the same tokens, by day and at night.
+10. **Two glasses, dark and light, picked by contrast (D86).** Each theme has a dark glass (dark tint, light text) and a light glass (light tint, dark text). The one that passes against what is behind it shows: text 4.5:1, edge 3:1. Tests check every known background in every theme and mode, and each background names its glass in tokens. Over something unknown, like a prototype in the designer toolkit, a component is told which glass to use, with a safe default. Not built yet.
 
 ## Shadows
 
@@ -44,7 +47,7 @@ Decided as D73 on Oct 20, 2026 ([the saved review page](../blob/main/docs/refere
 
 Two levels, each with its own home.
 
-- **Component rules** say what a component can do: every look, every state, every option, with plain labels. They live on the Components pages in Storybook and on this page. Rules 1 to 5 and 9 are component rules.
+- **Component rules** say what a component can do: every look, every state, every option, with plain labels. They live on the Components pages in Storybook and on this page. Rules 1 to 5, 9 and 10 are component rules.
 - **Product rules** say what one product chooses: where its light is and what it looks like, which components are Glass on which pages, its art, how bright its light is by day and at night. They live on [Themes](Themes), one section per product, and in Storybook under a Products section with one page per product. Rules 6 to 8 set the shared shape; each product fills in its own values.
 - **The direction:** the products drive the changes. When Life Hub, After Graduation or the toolkit needs something a component cannot do, that need becomes the component's new option, built so all three products can use it, and the product then picks it up. A product page never adds an option on its own, so no solution stays locked to one project.
 
@@ -75,5 +78,5 @@ Two more, later, if needed: make the drawing cheaper (no extra smoothing, no kep
 ## Where to look
 
 - The saved review page with every picture, including the three edge close-ups and the real Orb on a plain page: [docs/references/light-and-glass-rules](../blob/main/docs/references/light-and-glass-rules/index.html).
-- The decisions this page gathers: D57, D58, D59, D64, D69 and D70 in [Decisions](Decisions).
+- The decisions this page gathers: D57, D58, D59, D64, D69, D70 and D86 in [Decisions](Decisions).
 - The issues it answers: [#49](https://github.com/sharonlafleur1984/lantern-design-system/issues/49) and [#4](https://github.com/sharonlafleur1984/lantern-design-system/issues/4).

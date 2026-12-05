@@ -1,6 +1,6 @@
 # Decisions
 
-**Last updated:** November 12, 2026
+**Last updated:** December 5, 2026
 
 Newest first.
 
@@ -8,8 +8,11 @@ Newest first.
 
 Each decision has an ID (D1 is the oldest), so a pull request or another document can point to it: "see D12." A new decision takes the next number.
 
+When a later decision replaces all or part of an earlier one, the earlier row and entry say so, like "(replaced by D62)". Follow the newest decision. A replaced rule is history, never a rule to bring back.
+
 | ID | Date | Decision |
 |---|---|---|
+| D86 | Dec 5, 2026 | Two glasses, dark and light, picked by contrast; the only placement rule is never glass on glass |
 | D75 | Nov 12, 2026 | Truncation: labels in fixed-size places end in an ellipsis with the full text kept; numbers are never cut |
 | D74 | Oct 21, 2026 | Try it out's side panel follows the mouse: hovering a part shows it, a click pins it |
 | D73 | Oct 20, 2026 | Shadows: one light casts every shadow, at one of three heights; the static shadow tokens retire |
@@ -21,34 +24,34 @@ Each decision has an ID (D1 is the oldest), so a pull request or another documen
 | D67 | Oct 19, 2026 | The paint bucket goes; the Background menu under Try it out replaces it |
 | D66 | Oct 19, 2026 | Compare all: one orb moves across the stacked themes |
 | D65 | Oct 19, 2026 | The component page: theme tabs, controls above Try it out, and a side panel with Details and Format |
-| D64 | Oct 18, 2026 | Glass is see-through only on art; on a plain page it's Solid with a glass edge |
+| D64 | Oct 18, 2026 | Glass is see-through only on art; on a plain page it's Solid with a glass edge (partly replaced by D70) |
 | D62 | Oct 16, 2026 | Fireside gets a full light look, built from the toolkit's light work area |
 | D61 | Oct 15, 2026 | Fireside's light mode changes only the work area (replaced by D62) |
 | D60 | Oct 15, 2026 | Lantern's cover is lit by its own orb: the drawing stays, the renderer adds the glass, the light on the copper and the shadow |
 | D59 | Oct 15, 2026 | The page's light is drawn by the renderer: the surface is lit, not covered; the default everywhere the orb lights glass |
-| D58 | Oct 15, 2026 | The light may move on real pages; staying still is a choice |
-| D57 | Oct 15, 2026 | The orb: one glowing glass marble in the theme's color, the light you drag when exploring glass |
+| D58 | Oct 15, 2026 | The light may move on real pages; staying still is a choice (partly replaced by D70) |
+| D57 | Oct 15, 2026 | The orb: one glowing glass marble in the theme's color, the light you drag when exploring glass (partly replaced by D58) |
 | D56 | Oct 15, 2026 | The component page is a story; every planned part has a page and a status |
 | D55 | Oct 15, 2026 | Glass works on plain backgrounds too; never glass on glass |
-| D52 | Oct 15, 2026 | One page template for every component's Docs tab |
+| D52 | Oct 15, 2026 | One page template for every component's Docs tab (partly replaced by D56) |
 | D51 | Oct 15, 2026 | Motion: open and close, a leaving curve, switching views and loading |
 | D50 | Oct 15, 2026 | Storybook: the theme picker sits on the page, and Compare all works on every story |
 | D49 | Oct 15, 2026 | Each theme picks its roundness (Square, Standard or Round); every corner follows the part's size |
 | D48 | Oct 15, 2026 | Card is a surface with typed parts; Tile is the clickable one; Action tile is for navigation; Solid and Glass everywhere |
 | D46 | Oct 14, 2026 | Action tile titles one size smaller; action tiles fit their space |
-| D45 | Oct 14, 2026 | One light per page, shown in Storybook as a sun on every glass story; a softer focus glow |
+| D45 | Oct 14, 2026 | One light per page, shown in Storybook as a sun on every glass story; a softer focus glow (partly replaced by D58) |
 | D44 | Oct 14, 2026 | States stories are still pictures; Playground is where states are tried |
 | D43 | Oct 14, 2026 | Fireside type: Newsreader for titles, Instrument Sans for everything else |
-| D42 | Oct 14, 2026 | Glass light follows the surroundings; glass cards only while empty; accessibility fallbacks for Glass tiles |
+| D42 | Oct 14, 2026 | Glass light follows the surroundings; glass cards only while empty; accessibility fallbacks for Glass tiles (partly replaced by D48) |
 | D41 | Oct 14, 2026 | Glass goes back to the shader demo, with its settings in every theme |
 | D40 | Oct 14, 2026 | Action tile works in every theme; Glass is the lens and follows the light; states are soft light |
 | D39 | Oct 14, 2026 | Releases attach a ready-built package file |
 | D38 | Oct 14, 2026 | The repo follows how-i-work; ESLint checks the code |
 | D37 | Oct 14, 2026 | Adding a theme is one folder |
-| D36 | Oct 14, 2026 | Two materials: Default and Glass |
+| D36 | Oct 14, 2026 | Two materials: Default and Glass (partly replaced by D48) |
 | D35 | Oct 14, 2026 | Components use React Aria's names; "theme" is the one word; themes are Spotlight, Sunrise and Fireside |
-| D34 | Oct 14, 2026 | Fireside is the third theme, for the designer toolkit |
-| D33 | Oct 12, 2026 | Action tiles and glass buttons use lens glass |
+| D34 | Oct 14, 2026 | Fireside is the third theme, for the designer toolkit (partly replaced by D43) |
+| D33 | Oct 12, 2026 | Action tiles and glass buttons use lens glass (placement rule replaced by D55) |
 | D32 | Oct 8, 2026 | Storybook backgrounds: artwork lives only in Page shell |
 | D31 | Oct 8, 2026 | Page-switching tiles never stack; on phones they become the bottom bar |
 | D30 | Oct 7, 2026 | Max content width is 1024px, shared by every product |
@@ -69,13 +72,13 @@ Each decision has an ID (D1 is the oldest), so a pull request or another documen
 | D15 | Oct 4, 2026 | After Graduation's React rebuild uses React Aria Components |
 | D14 | Oct 4, 2026 | After Graduation page shell: the page is a sheet rising out of the header |
 | D13 | Oct 4, 2026 | After Graduation type: a real scale, Cinzel title, Atkinson Hyperlegible Next |
-| D12 | Oct 4, 2026 | After Graduation uses glass for controls on artwork |
+| D12 | Oct 4, 2026 | After Graduation uses glass for controls on artwork (placement rule replaced by D55) |
 | D11 | Oct 4, 2026 | Big spaces shrink to about two thirds on phones; new layout-title-gap |
 | D10 | Oct 3, 2026 | Label styles named by purpose: label and label-meta |
 | D9 | Oct 3, 2026 | Two link levels, set in the skeleton, colored by each theme |
 | D8 | Oct 3, 2026 | Storybook is the source of truth, guarded by a token lock and visual tests |
 | D7 | Oct 3, 2026 | Each theme sets its own text sizes, and headings shrink on phones |
-| D6 | Sep 27, 2026 | Life Hub glass is for controls only |
+| D6 | Sep 27, 2026 | Life Hub glass is for controls only (replaced by D20) |
 | D5 | Sep 26, 2026 | After Graduation is quiet by default: color only communicates |
 | D4 | Sep 26, 2026 | Life Hub's Figma library doesn't change |
 | D3 | Sep 26, 2026 | Code is the source of truth for tokens |
@@ -83,6 +86,22 @@ Each decision has an ID (D1 is the oldest), so a pull request or another documen
 | D1 | Sep 26, 2026 | Structure taken from the Life Hub Library |
 
 ## Decisions
+
+<details>
+<summary><b>D86 · Dec 5, 2026:</b> Two glasses, dark and light, picked by contrast; the only placement rule is never glass on glass</summary>
+
+- **Decided by:** Sharon, first on Oct 18, 2026 in the designer toolkit's plan, and again on Dec 5, 2026, after the "only on art" rule kept coming back in new sessions.
+- **Decision:** each theme has two glasses: a dark glass (dark tint, light text) and a light glass (light tint, dark text). The one that passes against what is behind it shows: text 4.5:1, edge 3:1.
+- **Checked in tests:** the browser can't read the pixels behind glass, so the check runs in tests for every known background (each page, panel and art surface, in every theme and mode). Each background then names its glass in tokens.
+- **Over something unknown,** like a prototype inside the designer toolkit, a component is told which glass to use, with a safe default.
+- **The only placement rule:** never glass on glass. Contrast is fixed by picking the glass, never by limiting where glass goes.
+- **Why:** D64 came from a contrast problem (white-on-white glass buttons in light mode) and was written down as a placement rule. Sessions kept bringing that rule back because D64's row still read as current. This entry records the contrast fix as a contrast fix.
+- **Builds on:** D70 (glass is see-through wherever it is) and D55 (never glass on glass). Replaces the rest of D64's plain-page rule.
+- **Open:** D80 (on the unmerged `claude/decisions-backfill` branch) says "where clear glass fails, use frosted." Whether the dark and light glass are frosted glass, or a separate pick, is for Sharon to decide when she reviews D76 to D85.
+- **Number:** D76 to D85 are taken by the backfill branch, so this entry is D86.
+- **Code:** not built yet. Today each theme has one glass text color, `button.glass-ink`.
+
+</details>
 
 <details>
 <summary><b>D75 · Nov 12, 2026:</b> Truncation: labels in fixed-size places end in an ellipsis with the full text kept; numbers are never cut</summary>
@@ -182,7 +201,7 @@ Each decision has an ID (D1 is the oldest), so a pull request or another documen
   - Every component near the light reacts the same way, whatever the source.
 - **Component rules and product rules are kept apart:** component rules (what a component can do) live on the Components pages and the wiki; product rules (what each product chooses) live on the Themes page and a Products section in Storybook, one page per product. The products drive the changes: a product's need becomes a component option built for all three, and the product then picks it up. Nothing stays locked to one project.
 - **Why glass pages open slowly, and the fix:** the slow part is the light, not the glass. The renderer that lights the background (D59) and the orb drawing (D57) run on the main thread as the page opens, in one freeze of about two seconds; see-through glass itself costs about a tenth of a second. Sharon agreed to the first fix: show the page with its CSS glow, then draw the orb and the lit background in the next idle moment and fade them in. The numbers are on the wiki page.
-- **Not yet built:** rules 2, 4, 6, 7 and 8 describe where the code goes. Today glass is still see-through only on art, five components have no Glass switch, the cursor light is dark-mode only, and the light on a plain page is white. Each becomes its own pull request.
+- **Built so far (checked Dec 5, 2026):** rule 2 is in the code: glass is see-through on art and on a plain page alike, and `BackdropContext` does nothing (lantern-code `src/components/material.ts`). Of the five components in rule 4, Switch, Tag and Toggle button group have the Glass switch; Select and Checkbox don't yet. Rules 6, 7 and 8 weren't checked in this update.
 - **Replaces:** the "only on art" part of D64, and D58's dark-mode-only cursor light.
 - **Issues:** closes [#49](https://github.com/sharonlafleur1984/lantern-design-system/issues/49) and answers the open questions in [#4](https://github.com/sharonlafleur1984/lantern-design-system/issues/4).
 - **Code:** none yet; the wiki page and the saved review page are in the pull request that adds this entry.
@@ -192,6 +211,7 @@ Each decision has an ID (D1 is the oldest), so a pull request or another documen
 <details>
 <summary><b>D69 · Oct 20, 2026:</b> Every surface wears the glass edge by default, lit by the page's light</summary>
 
+- **Since D70:** glass is see-through on a plain page too. The "only on art" part of the Updates line below no longer applies.
 - **Decided by:** Sharon ("Glass edge on every component"), ahead of a client theme that will be mostly glass.
 - **Decision:** every component with an edge or a surface wears the shared glass edge from `src/components/glass.css` by default, on a plain page as well as on art.
 - **Which parts:** Button (Primary and Secondary), Card, Tile, Action tile, Select and its menu, Checkbox, Switch, Tag and Toggle button group, and every new part with a surface, Popover included.
@@ -273,6 +293,7 @@ Each decision has an ID (D1 is the oldest), so a pull request or another documen
 <details>
 <summary><b>D64 · Oct 18, 2026:</b> Glass is see-through only on art; on a plain page it's Solid with a glass edge</summary>
 
+- **Replaced in part by D70:** glass is see-through wherever it is, on art and on a plain page alike. The "only on art" rule and `BackdropContext` no longer apply. Which glass shows, dark or light, is D86.
 - **Decided by:** Sharon, reviewing Spotlight's Button page in light mode, where glass buttons were white on white: "If it's a light background then use border and shadow controls for glass with the fill maintaining the solid fills and focus behavior… Text always 4.5:1, edge 3:1, checked in tests for every theme and mode. Same for dark mode."
 - **On art** (Spotlight's header and its wheel, Sunrise's marble, a story's art), glass is see-through, as before. A container with art says so with `BackdropContext` (`'art'`); the page shell's header does. Anywhere else counts as a plain page, so glass is only see-through where the system knows art is behind it.
 - **On a plain page,** light or dark, a glass part keeps its Solid fill, text and focus ring, and still wears the glass: the same rim as on art, brightest where it faces the light with a glint where light leaves, and the shadow cast away from the light, both following the page's light. The rim's base line is `color-border-glass`, so the edge never fades out. Buttons, cards, tiles and action tiles do this; tags and toggle groups keep their Solid look.
@@ -336,6 +357,7 @@ Each decision has an ID (D1 is the oldest), so a pull request or another documen
 <details>
 <summary><b>D58 · Oct 15, 2026:</b> The light may move on real pages; staying still is a choice</summary>
 
+- **Replaced in part by D70:** the dark-mode-only cursor light. One light setting, Off, On or Follow, works in both modes.
 - **Decided by:** Sharon ("Let's move that way. I can always tell you to stay still in the future, but if I change my mind and move again, that's fine too.")
 - **Replaces part of D45 and D57:** a full page's light no longer has to stay still at `light-from-right` and `light-top`. Those tokens are where it rests, and staying still remains a choice Sharon can switch back to.
 - **How it moves depends on the theme (Sharon):** Sunrise's light follows the time of day. Spotlight's and Fireside's stay still at the light tokens for now.
@@ -347,6 +369,7 @@ Each decision has an ID (D1 is the oldest), so a pull request or another documen
 <details>
 <summary><b>D57 · Oct 15, 2026:</b> The orb: one glowing glass marble in the theme's color, the light you drag when exploring glass</summary>
 
+- **Replaced in part by D58:** a full page's light no longer has to stay still.
 - **Decided by:** Sharon, after three first directions ("not a big fan of any of these"): "take the primary color of an area and apply it as a light source with lots and lots of glowing"; "the stroke seems to be even all the way around… that would never happen"; "a little brighter"; "these orbs should go into my design library… the color will change based on the theme."
 - **One orb, in the library:** `Orb` (and `ORB_START`, on the right, two thirds down) replaces the three looks Storybook had: the page light's flat yellow dot, the Glass playground's dot with a glow, and Try it out's sun with a core and halo.
 - **The look:** a small glass marble, darker at the top, with a bright crescent where light catches its top edge and light pooling at the bottom. Its rim isn't the same thickness all the way round: thick and bright along the bottom, thin at the top. Its light spills out as a wide bloom of its own color.
@@ -398,6 +421,7 @@ Each decision has an ID (D1 is the oldest), so a pull request or another documen
 <details>
 <summary><b>D52 · Oct 15, 2026:</b> One page template for every component's Docs tab</summary>
 
+- **Replaced in part by D56:** the Docs tab, Examples and the theme picker's Mode and Background. The component page is a story.
 - **Decided by:** Sharon ("This is the template I want you to use for every single page"; "I liked the radio buttons better ... I just care about the content")
 - **Neutral grays:** the page's own grays have no hue, so they never shift how a theme's colors look (Sharon, Oct 15).
 - **The order:** updated date, name, what it does in one line, the React Aria part and a status (Ready, In review or Experimental, a dot and a word), the theme picker, Try it, When to use (use it for, use something else for), Examples (one story each, with a heading, one line and its code), Do and don't, Accessibility (keys, what a screen reader says, the four standard checks, anything different), For engineers (import, props, tokens; folded away) and Related.
@@ -478,6 +502,7 @@ Each decision has an ID (D1 is the oldest), so a pull request or another documen
 <details>
 <summary><b>D45 · Oct 14, 2026:</b> One light per page, shown in Storybook as a sun on every glass story; a softer focus glow</summary>
 
+- **Replaced in part by D58:** a full page's light no longer has to stay still.
 - **Decided by:** Sharon ("we need to show a light source on any surface that shows glass"; "the focus is too much")
 - **One light per page:** an element marked `data-glass-light` is the page's light (`PAGE_LIGHT`). Glass with no light of its own is lit from the nearest one around it, so every glass on the page shares one light. Moving it (then firing `LIGHT_CHANGE`) moves every rim, highlight and shadow. A glass group's own `source` or `light` still wins, and with no page light the light tokens are used as before.
 - **Storybook:** each theme panel lights its glass from its own real background (the same art and light as the Glass playground), so glass looks the same in every story as it does in the playground. Groups inside a lit panel don't light themselves (`LitContext`), and a lens leaves glass inside a nested lit container to that container's lens.
@@ -505,6 +530,7 @@ Each decision has an ID (D1 is the oldest), so a pull request or another documen
 <details>
 <summary><b>D42 · Oct 14, 2026:</b> Glass light follows the surroundings; glass cards only while empty; accessibility fallbacks for Glass tiles</summary>
 
+- **Replaced in part by D48:** any card can be Glass, not only an empty one.
 - **Decided by:** Sharon (the empty-card idea, and yes to the light-physics review's fixes and the two items taken from the [liquid-glass skill](https://github.com/haider-nawaz/liquid-glass-skill))
 - **Gaps:** an edge facing a neighbor that sits between it and the light catches less light (up to 60% less, never all of it, since the light also comes from above).
 - **Edges take the surroundings' color:** away from the light, the very edge mirrors the colors around it, as real glass does at a glancing angle, instead of a white line.
@@ -588,6 +614,7 @@ Each decision has an ID (D1 is the oldest), so a pull request or another documen
 <details>
 <summary><b>D36 · Oct 14, 2026:</b> Two materials: Default and Glass</summary>
 
+- **Replaced in part by D48:** the material names. Components use `appearance`, Solid or Glass.
 - **Decided by:** Sharon
 - **Decision:** every component with a glass look has a `material` setting with two looks. **Default** is the subtle frosted look (the shared recipe in `glass.css`). **Glass** bends the art behind it at its edge (until now called "lens glass").
 - **Which components:** Button (its glass style), Action tile, Card, Tag, Toggle button group (its sliding indicator) and Page shell (the tiles and buttons in its header).
@@ -647,6 +674,7 @@ Each decision has an ID (D1 is the oldest), so a pull request or another documen
 <details>
 <summary><b>D34 · Oct 14, 2026:</b> Fireside is the third theme, for the designer toolkit</summary>
 
+- **Replaced in part by D43:** Fireside's type. Cinzel and Atkinson Hyperlegible Next are gone from Fireside.
 - **Decided by:** Sharon
 - **Decision:** the designer toolkit's Fireside skin is a theme here, `tokens/themes/designer-toolkit`, and appears in Storybook's Theme picker as "Designer toolkit (Fireside)". It is always dark, so it has no dark folder and the Mode switch doesn't change it.
 - **Colors:** Retro, the colors Sharon picked to update Fireside (the toolkit's shell preview, Oct 13). **Peach copper (#E1A36F) is the primary color:** the main button, focus and the selected item, with near-black text on it. It replaces bright rust. Behind it: a deep teal-black page (#08161A), teal panels, cream text, and soft yellow for supporting text. Status colors keep their jobs: red for danger, green for success, yellow for warnings. Every text pair passes 4.5:1 (tests/tokens.test.ts).
@@ -662,6 +690,7 @@ Each decision has an ID (D1 is the oldest), so a pull request or another documen
 <details>
 <summary><b>D33 · Oct 12, 2026:</b> Action tiles and glass buttons use lens glass</summary>
 
+- **Replaced in part by D55:** "only on artwork the system controls." Glass goes on any background except glass.
 - **Decided by:** Sharon
 - **Decision:** action tiles and glass buttons are lens glass. The lens bends the artwork behind the glass at its curved edge, strongest at the very edge and clear in the middle, with almost no blur. It never bends or blurs the text or icons; they stay crisp on top.
 - **Only on artwork the system controls:** After Graduation's header and Life Hub's marble backgrounds. Everything else keeps the current glass.
@@ -904,6 +933,7 @@ Each decision has an ID (D1 is the oldest), so a pull request or another documen
 <details>
 <summary><b>D12 · Oct 4, 2026:</b> After Graduation uses glass for controls on artwork</summary>
 
+- **Replaced in part by D55:** glass is not limited to controls on artwork. Glass goes on any background except glass.
 - **Decided by:** Sharon
 - **Decision:** controls that float on artwork (header episode buttons, lane school tags, bottom navigation) are glass. Page controls and content stay solid. This updates the Sep 27 rule that After Graduation stays solid everywhere.
 - **One light source:** every effect follows the light where the header's rays start. The art darkens smoothly with distance from it, rays fade as they travel, and each glass rim is brightest on the side facing it, with a faint glint opposite. Highlights with no light source (glows, blobs) are not allowed.
@@ -971,6 +1001,7 @@ Each decision has an ID (D1 is the oldest), so a pull request or another documen
 <details>
 <summary><b>D6 · Sep 27, 2026:</b> Life Hub glass is for controls only</summary>
 
+- **Replaced by D20:** Life Hub glass is not limited to controls. It is still never glass on glass.
 - **Decided by:** Sharon
 - **Decision:** liquid glass goes on controls: buttons, the top bar, navigation and pills. Content cards and callouts stay solid or lightly translucent, with no blur, so there is never glass on glass. After Graduation stays solid everywhere (updated Oct 4: glass for controls on artwork).
 - **Why:** closest to Apple's Liquid Glass guidance (glass is the layer that floats above content) and easiest to read.
