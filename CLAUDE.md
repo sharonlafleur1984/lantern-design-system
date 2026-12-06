@@ -25,7 +25,7 @@ Lantern design system: the plan and docs for one shared design system with a the
 
 ## Where everything is
 
-Start with [`docs/wiki/Documents.md`](docs/wiki/Documents.md): every document in this project and when to open it. When you add or remove a document, update its row there and in the private Notion index in the same pass.
+Start with [`docs/wiki/Documents.md`](docs/wiki/Documents.md): every document in this project and when to open it. When you add or remove a document, update its row there in the same pull request. It is the only document index; there is no Notion copy.
 
 ## Skills to use
 
