@@ -11,7 +11,7 @@ Private files aren't here. They're listed in Sharon's private Notion document in
 | Document | Read this when |
 |---|---|
 | [Dashboard](Home) | You need the big picture, current status, or what needs a decision |
-| [Roadmap](Roadmap) | Deciding what to work on next |
+| [Roadmap](https://github.com/users/sharonlafleur1984/projects/8/views/2?layout=roadmap) (Lantern project) | Deciding what to work on next |
 | [Decisions](Decisions) | Checking why something was decided |
 | [Themes](Themes) | You need to know what makes each theme (Spotlight, Sunrise, Fireside) look the way it does |
 | [Add a theme](Add-a-theme) | Adding a theme for a new product |
