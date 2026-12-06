@@ -299,7 +299,7 @@ When a later decision replaces all or part of an earlier one, the earlier row an
 <details>
 <summary><b>D73 · Oct 20, 2026:</b> Shadows: one light casts every shadow, at one of three heights; the static shadow tokens retire</summary>
 
-- **Decided by:** Sharon, after the Popover's drop shadow looked wrong next to the lit cards ("the shadow that's being used doesn't look natural"), from a draft with mocks ([Shadow rules](../blob/main/docs/references/shadow-rules/index.html), saved from the Claude page she reviewed): "I approve the shadow rules."
+- **Decided by:** Sharon, after the Popover's drop shadow looked wrong next to the lit cards ("the shadow that's being used doesn't look natural"), from a draft with mocks ([Shadow rules](https://github.com/sharonlafleur1984/lantern-design-system/blob/801fdb2/docs/references/shadow-rules/index.html), saved from the Claude page she reviewed): "I approve the shadow rules."
 - **The rules,** now a section of [Light and glass](Light-and-glass):
   - One light casts every shadow. A shadow is the glass cast from the page's light (D69), away from the light, in the theme's cast color at the theme's strength. No component has a shadow of its own. The three static shadow tokens, `shadow-rest`, `shadow-hover` and `shadow-float`, retire once the last component has moved.
   - Three heights and nothing in between: Resting (in the page's flow, a short cast and a contact shadow), Raised (lifted toward the light, twice the distance, wider; a hover or a press), Floating (above the page, four times the distance, widest and faintest; anything React Aria floats).
@@ -318,7 +318,7 @@ When a later decision replaces all or part of an earlier one, the earlier row an
 <details>
 <summary><b>D72 · Oct 20, 2026:</b> The Orb's focus: one ring per theme, tight on the ball, with a light band inside</summary>
 
-- **Decided by:** Sharon, through seven rounds of notes on an options page ([Orb focus ring options](../blob/main/docs/references/orb-focus-ring/index.html), saved from the Claude page she reviewed), then "approve the orb focus work."
+- **Decided by:** Sharon, through seven rounds of notes on an options page ([Orb focus ring options](https://github.com/sharonlafleur1984/lantern-design-system/blob/801fdb2/docs/references/orb-focus-ring/index.html), saved from the Claude page she reviewed), then "approve the orb focus work."
 - **Why the Orb has focus at all:** only where a person can move the light. In Storybook's glass stories, the playground and Try it out, the Orb is a control you drag or move with the arrow keys, so it has to show where the keyboard is. On a product page the light's source is the product's own component and a still Orb is decorative, never in the tab order.
 - **The ring sits on the ball,** not on the 44px hit area, and is sized from the ball (the light band an eighth of its size, the ring a quarter), so a bigger Orb gets a bigger ring. Sharon: "can't it nest just outside the size of the orb and adjust based on the size of the orb."
 - **One color per theme, both modes,** the shared token `color-border-focus-orb`: the theme's focus color stepped toward white until it sits just above 3:1 on the light page, which leaves room to spare on the dark one (Sharon: "the dark could work for both light and dark which makes this simpler"). Spotlight `#db626d`, Sunrise `#888585`, Fireside `#a3735e`, each 3.3:1 or better in light and 4:1 or better in dark, held one step back from the edge so a different monitor still passes. The dark mode's own ring could not serve both: it is 2.1:1 on Spotlight's light page and 1.0:1 on Sunrise's.
@@ -335,7 +335,7 @@ When a later decision replaces all or part of an earlier one, the earlier row an
 <details>
 <summary><b>D71 · Oct 20, 2026:</b> Six contrast fixes: each gap takes the nearest color that passes, three of them Sharon's own picks</summary>
 
-- **Decided by:** Sharon, from a page of swatches drawn with the real token values ([Contrast fixes to pick](../blob/main/docs/references/contrast-fixes/index.html), saved from the Claude page she reviewed). "On contrast fixes and light and glass rules, I think we are good, I agree."
+- **Decided by:** Sharon, from a page of swatches drawn with the real token values ([Contrast fixes to pick](https://github.com/sharonlafleur1984/lantern-design-system/blob/801fdb2/docs/references/contrast-fixes/index.html), saved from the Claude page she reviewed). "On contrast fixes and light and glass rules, I think we are good, I agree."
 - **The six fixes,** each measured the way the contrast test measures:
   - **The neutral Callout's icon chip** uses the tertiary ink instead of the muted ink, in every theme. White on it is 5.1:1 or better everywhere; on Sunrise light's muted ink it was 2.6:1.
   - **The Switch's off track** uses the tertiary ink instead of the muted ink, in every theme. The track is 5.1:1 or better on the page and the white knob 5.3:1 or better on it.
@@ -353,7 +353,7 @@ When a later decision replaces all or part of an earlier one, the earlier row an
 <details>
 <summary><b>D70 · Oct 20, 2026:</b> Light and glass rules: glass bends everywhere, one light per page, and the light takes its color from what it falls on</summary>
 
-- **Decided by:** Sharon, in two rounds of notes on the draft ([Light and glass rules](../blob/main/docs/references/light-and-glass-rules/index.html), saved from the Claude page she reviewed) and then "I think we are good, I agree."
+- **Decided by:** Sharon, in two rounds of notes on the draft ([Light and glass rules](https://github.com/sharonlafleur1984/lantern-design-system/blob/801fdb2/docs/references/light-and-glass-rules/index.html), saved from the Claude page she reviewed) and then "I think we are good, I agree."
 - **The rules** are the wiki page [Light and glass](Light-and-glass), nine of them. In short:
   - One light per page, and every component with a surface answers it (D69).
   - Glass bends what is behind it wherever it is: art, a photo or a plain page. Solid keeps its fill and wears the edge. Which one a component uses is the designer's choice per use, never the system's guess. This replaces the "only on art" part of D64.

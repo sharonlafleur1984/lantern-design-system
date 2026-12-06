@@ -2,7 +2,7 @@
 
 **Last updated:** December 5, 2026
 
-One page for the light and the glass: when a component is see-through, when it is Solid with a glass edge, where the light comes from, how bright it is. Decided as D70 on Oct 20, 2026, from a draft Sharon reviewed in two rounds ([the saved review page](../blob/main/docs/references/light-and-glass-rules/index.html), with pictures). It gathers D57 to D64 and D69, replaces the "only on art" part of D64, and adds D86.
+One page for the light and the glass: when a component is see-through, when it is Solid with a glass edge, where the light comes from, how bright it is. Decided as D70 on Oct 20, 2026, from a draft Sharon reviewed in two rounds ([the saved review page](https://github.com/sharonlafleur1984/lantern-design-system/blob/801fdb2/docs/references/light-and-glass-rules/index.html), with pictures). It gathers D57 to D64 and D69, replaces the "only on art" part of D64, and adds D86.
 
 Where the code stands (checked Dec 5, 2026): rule 2 is built, so glass is see-through on art and on a plain page alike. Select and Checkbox still have no Glass switch (rule 4). Rules 6, 7 and 8 weren't checked in this update.
 
@@ -26,7 +26,7 @@ Where the code stands (checked Dec 5, 2026): rule 2 is built, so glass is see-th
 
 ## Shadows
 
-Decided as D73 on Oct 20, 2026 ([the saved review page](../blob/main/docs/references/shadow-rules/index.html), with mocks).
+Decided as D73 on Oct 20, 2026 ([the saved review page](https://github.com/sharonlafleur1984/lantern-design-system/blob/801fdb2/docs/references/shadow-rules/index.html), with mocks).
 
 1. **One light casts every shadow.** A shadow is the glass cast from the page's light (D69): away from the light, in the theme's cast color, at the theme's strength. No component has a shadow of its own. The static tokens `shadow-rest`, `shadow-hover` and `shadow-float` retire once the last component has moved.
 2. **Three heights, and nothing in between.** Resting: in the page's flow, a short cast and a tight contact shadow. Raised: lifted toward the light, twice the distance and wider; a hover or a press does this. Floating: above the page, four times the distance, widest and faintest; anything React Aria floats.
@@ -77,6 +77,6 @@ Two more, later, if needed: make the drawing cheaper (no extra smoothing, no kep
 
 ## Where to look
 
-- The saved review page with every picture, including the three edge close-ups and the real Orb on a plain page: [docs/references/light-and-glass-rules](../blob/main/docs/references/light-and-glass-rules/index.html).
+- The saved review page with every picture, including the three edge close-ups and the real Orb on a plain page: [Light and glass rules, as reviewed](https://github.com/sharonlafleur1984/lantern-design-system/blob/801fdb2/docs/references/light-and-glass-rules/index.html). It is kept in the repo's history as the record of the review; the rules above are the current ones.
 - The decisions this page gathers: D57, D58, D59, D64, D69, D70 and D86 in [Decisions](Decisions).
 - The issues it answers: [#49](https://github.com/sharonlafleur1984/lantern-design-system/issues/49) and [#4](https://github.com/sharonlafleur1984/lantern-design-system/issues/4).

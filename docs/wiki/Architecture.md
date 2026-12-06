@@ -1,6 +1,6 @@
 # How it fits together
 
-**Last updated:** October 14, 2026
+**Last updated:** December 5, 2026
 
 One page on how a value gets from a token file to a product's screen. Open this before changing the build, or when something shows up in one place and not another.
 
@@ -22,12 +22,15 @@ One page on how a value gets from a token file to a product's screen. Open this 
 
 | Check | Runs | Catches |
 |---|---|---|
-| `tests/tokens.test.ts` | `npm test`, every pull request | A theme missing a shared name, text under 4.5:1 contrast, a theme setting spacing, a token set twice, a theme without `theme.json` or fonts |
+| `tests/tokens.test.ts` | `npm test`, before every push (the pre-push hook) | A theme missing a shared name, text under 4.5:1 contrast, a theme setting spacing, a token set twice, a theme without `theme.json` or fonts |
 | `tests/token-lock.test.ts` | `npm test` | Any token value that changed. Update on purpose with `npm run test:update`. |
 | `tests/component-css.test.ts` | `npm test` | Raw colors, sizes or weights in component CSS, a `var()` that isn't a token, a breakpoint that isn't shared |
 | `tests/components.test.tsx` | `npm test` | Components that lose their role, name or keyboard behavior, and axe accessibility errors |
-| ESLint | `npm run lint` | Code mistakes: React hook rules, accessibility in JSX |
-| Screenshots (`tests/visual/`) | Every pull request | Any story that looks different in any theme. Approve with the `update-screenshots` label. |
+| ESLint | `npm run lint`, before every push | Code mistakes: React hook rules, accessibility in JSX |
+| Screenshots (`tests/visual/`) | `npm run test:visual`, on Sharon's Mac for screen changes | Any story that looks different in any theme. A difference doesn't block a merge: after a change you meant, save the new pictures with `npm run test:visual:update` and commit them. |
+| Accessibility (Playwright) | `npm run test:a11y`, for screen changes | axe errors on the built Storybook pages |
+
+None of these run in GitHub Actions. Lantern has no workflows, because Actions minutes cost money.
 
 ## Where the materials come from
 
