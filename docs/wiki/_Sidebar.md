@@ -1,7 +1,8 @@
 **[Dashboard](Home)**
 
 **Plan**
-- [Roadmap](Roadmap)
+- [Roadmap](https://github.com/users/sharonlafleur1984/projects/8/views/2?layout=roadmap)
+- [Milestones](https://github.com/users/sharonlafleur1984/projects/8/views/1)
 - [Tasks](https://github.com/sharonlafleur1984/lantern-design-system/issues)
 
 **Reference**
