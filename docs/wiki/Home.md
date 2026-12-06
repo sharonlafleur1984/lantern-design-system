@@ -2,9 +2,17 @@
 
 **Last updated:** December 5, 2026
 
-I was working on my own projects and wanted my own look and feel. I also wanted to experiment with glass components, and with the idea of a design system made of glass that responds to a light source. That's Lantern.
+Lantern is the design system behind my own products: one shared base of tokens and accessible components, with a theme for each product. It's also where I push on an idea I care about, a system made of glass that responds to a light source.
 
 [Open Lantern in Storybook](https://lanterndesignsystem.netlify.app/)
+
+## How Lantern is built
+
+- **Tokens first.** Color, type, space, radius and motion are tokens in a shared base. Each theme changes the look, never the structure.
+- **Accessible by default.** Interactive components are built on React Aria and checked against WCAG 2.2. Every component page shows its keyboard, screen reader and contrast checks.
+- **Mobile and responsive from the start.** Every component can be previewed at phone, tablet and desktop widths, and layouts adapt to the space they're given.
+- **Glass that reacts to light.** Glass surfaces pick up a light source you can move, and turn solid when Reduce transparency or Increase contrast is on.
+- **Every decision is written down.** 82 decisions so far, each with why it was made and what it replaced.
 
 ## What are you looking for?
 
@@ -12,20 +20,20 @@ I was working on my own projects and wanted my own look and feel. I also wanted 
 | --- | --- |
 | How the glass and light work | [Glass demo](https://lanterndesignsystem.netlify.app/?path=/story/foundations-glass--demo) and the [light and glass rules](Light-and-glass) |
 | A theme's color palette | [Colors](https://lanterndesignsystem.netlify.app/?path=/story/foundations-colors--palette). Pick a theme in the toolbar. |
-| How buttons respond | [Button, Try it out](https://lanterndesignsystem.netlify.app/?path=/story/components-button--try-it-out) |
+| How a component responds, on any screen | [Button, Try it out](https://lanterndesignsystem.netlify.app/?path=/story/components-button--try-it-out) |
 | How a component meets accessibility | [Button, Accessibility](https://lanterndesignsystem.netlify.app/?path=/story/components-button--accessibility) |
 | What makes each theme different | [Themes](Themes) |
-| How it all fits together | [How it fits together](Architecture) |
+| How the pieces fit together | [How it fits together](Architecture) |
 | Why something was built the way it was | [Decisions](Decisions) |
 | Where it's going | [Roadmap](Roadmap) |
 
 ## Where Lantern stands
 
-I've built out the basic components and the plan, and built a place to house it all in Storybook.
+The base, the core components and the plan are built, and every component has its own page in Storybook. Three themes run on the same base today.
 
 ## What's next
 
-I'll keep adding functionality and new themes over time, so a new project is easy to start.
+More components and more themes, added over time, so every new project starts from a working system instead of a blank page.
 
 ## Links
 
