@@ -25,7 +25,8 @@ Each theme is named after a type of light.
 | --- | --- |
 | Component Library | [Storybook](https://lanterndesignsystem.netlify.app/) |
 | Decision Log | [Decisions](Decisions) |
-| What's next? | [Roadmap](Roadmap) |
+| What's next? | [Roadmap](https://github.com/users/sharonlafleur1984/projects/8/views/2?layout=roadmap) |
+| Milestones | [Milestones](https://github.com/users/sharonlafleur1984/projects/8/views/1) |
 | Task Log | [Issues](https://github.com/sharonlafleur1984/lantern-design-system/issues) |
 | Wiki Documentation | [sharonlafleur1984/lantern-design-system](https://github.com/sharonlafleur1984/lantern-design-system) |
 | Code (private) | [sharonlafleur1984/lantern-code](https://github.com/sharonlafleur1984/lantern-code) |
