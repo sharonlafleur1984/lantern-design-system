@@ -83,7 +83,7 @@ Each decision has an ID (D1 is the oldest), so a pull request or another documen
 | D11 | Oct 4, 2026 | Big spaces shrink to about two thirds on phones; new layout-title-gap |
 | D10 | Oct 3, 2026 | Label styles named by purpose: label and label-meta |
 | D9 | Oct 3, 2026 | Two link levels, set in the skeleton, colored by each theme |
-| D8 | Oct 3, 2026 | Storybook is the source of truth, guarded by a token lock and visual tests |
+| D8 | Oct 3, 2026 | Storybook is the source of truth, guarded by a token lock and visual tests (partly replaced by D85) |
 | D7 | Oct 3, 2026 | Each theme sets its own text sizes, and headings shrink on phones |
 | D6 | Sep 27, 2026 | Life Hub glass is for controls only |
 | D5 | Sep 26, 2026 | After Graduation is quiet by default: color only communicates |
@@ -104,7 +104,7 @@ Each decision has an ID (D1 is the oldest), so a pull request or another documen
   - When a check finds Figma and the code looking different, it fails and asks Sharon. She picks Figma, the code or neither, and the other side is changed to match.
 - **Why:** Sharon signs off on how things look in Figma. Code built from an older picture drifted from what she approved, and nothing told her.
 - **Code:** the "source of truth" rule in lantern-code's `AGENTS.md`.
-- **Backfilled** on Nov 19 from the commits and the conversation, for Sharon to confirm.
+- **Confirmed** by Sharon on Dec 5, 2026, after the Nov 19 backfill.
 
 </details>
 
@@ -119,8 +119,10 @@ Each decision has an ID (D1 is the oldest), so a pull request or another documen
   - New base token: `control.height.multiline` (80px).
   - Number field uses the same box. Its stepper buttons are two small icon-only tertiary Buttons at the end of the box. They're named after the label, out of the tab order, and turn off at the minimum and maximum.
   - `hideStepper` leaves the steppers out. Read-only shows the value as plain text.
+- **Why:** so every field looks and works the same, on React Aria's fields.
+- **Frosted** here means Frosted regular until Frosted thin and thick are built (D86).
 - **Code:** [lantern-code #186](https://github.com/sharonlafleur1984/lantern-code/pull/186) (fixes [#58](https://github.com/sharonlafleur1984/lantern-design-system/issues/58)) and [lantern-code #187](https://github.com/sharonlafleur1984/lantern-code/pull/187).
-- **Backfilled** on Nov 19 from the commits, for Sharon to confirm.
+- **Confirmed** by Sharon on Dec 5, 2026, after the Nov 19 backfill.
 
 </details>
 
@@ -133,8 +135,10 @@ Each decision has an ID (D1 is the oldest), so a pull request or another documen
   - The label uses the control label type, the same as Button's.
   - The knob's slide and every color change share the base duration and the move easing. With Reduce motion they're instant.
   - The label sits right (the default), left or on top.
+- **Why:** so Switch matches Button, and off never reads as unavailable.
+- **Corners:** the track and knob follow the theme's roundness (D49).
 - **Code:** [lantern-code #185](https://github.com/sharonlafleur1984/lantern-code/pull/185).
-- **Backfilled** on Nov 19 from the commits and the conversation, for Sharon to confirm.
+- **Confirmed** by Sharon on Dec 5, 2026, after the Nov 19 backfill.
 
 </details>
 
@@ -149,8 +153,9 @@ Each decision has an ID (D1 is the oldest), so a pull request or another documen
   - Icon-only buttons get no halo. It goes only behind words.
 - **Why:** a patch read as a smudge and clipped into hard edges in tight rows, like the ruler. A halo reads as natural light and works inside glass.
 - **Replaces:** the patch's blur, spread and solid tokens.
+- **Longer text:** for more than a short label, or on very busy art, put the text on a surface instead (D86).
 - **Code:** [lantern-code #185](https://github.com/sharonlafleur1984/lantern-code/pull/185).
-- **Backfilled** on Nov 19 from the commits, for Sharon to confirm.
+- **Confirmed** by Sharon on Dec 5, 2026, after the Nov 19 backfill.
 
 </details>
 
@@ -166,9 +171,9 @@ Each decision has an ID (D1 is the oldest), so a pull request or another documen
   - With the light off, only buttons keep the fixed rim. Groups and cards rest without one, and fields keep just their 3:1 line.
 - **Why:** the old highlight fogged the lit edge, so the light read as haze. Light off needed to match the approved design instead of rules invented in code.
 - **Replaces:** the `glass.rest` tokens and the made-up button rim, field line, highlight and bevel tokens.
-- **Open:** whether this matches D69 ("every surface wears the glass edge") on a plain page is still for Sharon to decide.
+- **With D69:** D69's glass edge on every surface applies while the light is on. Light off is the calmer look Sharon approved, so cards and groups rest without a rim then.
 - **Code:** [lantern-code #184](https://github.com/sharonlafleur1984/lantern-code/pull/184) and [#185](https://github.com/sharonlafleur1984/lantern-code/pull/185).
-- **Backfilled** on Nov 19 from the commits, for Sharon to confirm.
+- **Confirmed** by Sharon on Dec 5, 2026, after the Nov 19 backfill.
 
 </details>
 
@@ -182,7 +187,7 @@ Each decision has an ID (D1 is the oldest), so a pull request or another documen
   - A gap fails loudly once it's fixed, so it gets taken off the list.
 - **Why:** D70 made glass see-through on plain pages too. Spotlight's and Fireside's glass ink is light, so their glass text on a light page was about 1:1, and every push failed.
 - **Code:** [lantern-code #181](https://github.com/sharonlafleur1984/lantern-code/pull/181) (D70's glass everywhere) and [#183](https://github.com/sharonlafleur1984/lantern-code/pull/183).
-- **Backfilled** on Nov 19 from the commits, for Sharon to confirm.
+- **Confirmed** by Sharon on Dec 5, 2026, after the Nov 19 backfill.
 
 </details>
 
@@ -196,7 +201,7 @@ Each decision has an ID (D1 is the oldest), so a pull request or another documen
   - Approving new screenshots is optional. The `visual` check is no longer required to merge.
 - **Why:** Actions minutes cost money, and a workflow that can't start shows up as a failed check.
 - **Code:** [lantern-code #179](https://github.com/sharonlafleur1984/lantern-code/pull/179) and [#180](https://github.com/sharonlafleur1984/lantern-code/pull/180).
-- **Backfilled** on Nov 19 from the commits, for Sharon to confirm.
+- **Confirmed** by Sharon on Dec 5, 2026, after the Nov 19 backfill.
 
 </details>
 
@@ -210,8 +215,9 @@ Each decision has an ID (D1 is the oldest), so a pull request or another documen
   - There's a new extra small size: `--icon-size-xsmall` (12px).
   - An icon beside a label is sized by the label: `--control-label-icon-size-small`, `-medium` and `-large` are 12, 16 and 16px.
   - An icon on its own is sized by the control: `--control-icon-size-*` are 16, 20 and 24px.
+- **Why:** so icons match the Figma library and line up with the text beside them.
 - **Code:** [lantern-code #176](https://github.com/sharonlafleur1984/lantern-code/pull/176).
-- **Backfilled** on Nov 19 from the commits, for Sharon to confirm.
+- **Confirmed** by Sharon on Dec 5, 2026, after the Nov 19 backfill.
 
 </details>
 
@@ -226,18 +232,20 @@ Each decision has an ID (D1 is the oldest), so a pull request or another documen
   - Nothing is removed. `ink-primary` and `accent-text` keep their old meaning until the breaking step.
   - The secondary Button's edge moves from the faint divider, which is under 3:1, to `--border-primary`. A new `outlineColor` option gives it a neutral edge.
 - **Why:** one name for one color, so Figma and code say the same thing.
+- **Next:** the old names retire in the next breaking release, so each color has one name. Apps move to the new names first.
 - **Code:** [lantern-code #173](https://github.com/sharonlafleur1984/lantern-code/pull/173), [#175](https://github.com/sharonlafleur1984/lantern-code/pull/175) and [#176](https://github.com/sharonlafleur1984/lantern-code/pull/176).
-- **Backfilled** on Nov 19 from the commits, for Sharon to confirm.
+- **Confirmed** by Sharon on Dec 5, 2026, after the Nov 19 backfill.
 
 </details>
 
 <details>
 <summary><b>D76 · Nov 12, 2026:</b> 1rem is 16px again</summary>
 
-- **Decided by:** Sharon. The change was made on Nov 3 and merged on Nov 12. No quote or reason is recorded; Sharon to add the reason.
+- **Decided by:** Sharon. The change was made on Nov 3 and merged on Nov 12.
 - **The rule:** the base is back to 1rem = 16px. Body text size is set on `body`, not `html`.
+- **Why:** it's the standard in React Aria.
 - **Code:** [lantern-code #172](https://github.com/sharonlafleur1984/lantern-code/pull/172).
-- **Backfilled** on Nov 19 from the commits, for Sharon to confirm.
+- **Confirmed** by Sharon on Dec 5, 2026, after the Nov 19 backfill.
 
 </details>
 
@@ -1105,6 +1113,7 @@ Each decision has an ID (D1 is the oldest), so a pull request or another documen
 <details>
 <summary><b>D8 · Oct 3, 2026:</b> Storybook is the source of truth, guarded by a token lock and visual tests</summary>
 
+- **Replaced in part by D85:** a new component's design starts in Figma until Sharon approves it there, and when Figma and code differ, Sharon picks which is right.
 - **Decided by:** Sharon
 - **Decision:** Figma is for ideas; the exact rules live in code and Storybook. Two checks guard against drift: a token lock (every token value saved in the repo, any change shown and approved in the pull request) and visual tests (every story screenshotted at phone, tablet and desktop, compared with approved screenshots). The Life Hub Figma export test is retired; the token lock replaces it and covers both themes.
 - **Why:** the Figma test only covered Life Hub, and checked a frozen export instead of the system itself. After Graduation had no guard at all.
