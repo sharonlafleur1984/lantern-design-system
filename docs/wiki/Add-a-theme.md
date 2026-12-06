@@ -1,6 +1,6 @@
 # Add a theme
 
-**Last updated:** October 20, 2026
+**Last updated:** December 5, 2026
 
 A theme is one folder. Storybook, the docs pages, the tests and the package all find it on their own.
 
@@ -40,7 +40,7 @@ A theme for a client project stays in that project's private repo and is never a
    ```
    It builds every theme into `build-theme-check/` and runs the contract, readability, spacing, roundness, once-per-token and glass contrast checks on all of them. Lantern's own build and token lock stay as they were.
 4. **Take the build.** The built theme is `build-theme-check/css/<id>.css` and `build-theme-check/json/<id>.json`. Copy them into the other repo, next to where its app loads Lantern's `base.css` and `components.css`.
-5. **Check it on every pull request there.** The other repo's workflow checks out lantern-code beside it, with a token that can read it, and runs step 3. A pull request there fails the way one here would.
+5. **Check it before every push there.** Add step 3 to the other repo's pre-push hook, with lantern-code checked out beside it. A push there fails the way one here would. Like Lantern, it runs on your own machine, not in GitHub Actions.
 
 The same checks run in both places. A shared token name added to Lantern's base shows up in the other repo as a failing contract check the next time it runs.
 
