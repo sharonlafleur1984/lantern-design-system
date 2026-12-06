@@ -1,54 +1,31 @@
-# Lantern
+# Lantern Design System
 
-**Last updated:** December 5, 2026
+**Last updated:** December 2, 2026
 
-Lantern is the design system behind my own products: one shared base of tokens and accessible components, with a theme for each product. It's also where I push on an idea I care about, a system made of glass that responds to a light source.
+## What is Lantern?
 
-[Open Lantern in Storybook](https://lanterndesignsystem.netlify.app/)
+One design system with one solid base, and lighter themes on top that can still change the whole look. What I learn building one theme flows into the others. That makes every product faster to build, more consistent and accessible by default.
 
-## The goal
+Each theme is named after a type of light.
 
-The goal was to create a single design system product that can share a single base, and allow for more shallow customizable themes to create fully customizable looks while keeping a solid foundation, and learnings from one look can flow easily into another. That makes every product faster to build, more consistent and accessible by default.
-
-## How I know it's working
-
-- All three products build on the base.
-- A fix made once in the base reaches every product.
-- Every theme passes the contrast checks automatically.
-
-## How Lantern is built
-
-- **Tokens first.** Color, type, space, radius and motion are tokens in a shared base. Each theme changes the look, never the structure.
-- **Accessible by default.** Interactive components are built on React Aria and checked against WCAG 2.2. Every component page shows its keyboard, screen reader and contrast checks.
-- **Mobile and responsive from the start.** Every component can be previewed at phone, tablet and desktop widths, and layouts adapt to the space they're given.
-- **Glass that reacts to light.** Glass surfaces pick up a light source you can move, and turn solid when Reduce transparency or Increase contrast is on.
-- **Every decision is written down.** 82 decisions so far, each with why it was made and what it replaced.
-
-## What are you looking for?
-
-| You want to see | Go here |
+| Theme | Project |
 | --- | --- |
-| How the glass and light work | [Glass demo](https://lanterndesignsystem.netlify.app/?path=/story/foundations-glass--demo) and the [light and glass rules](Light-and-glass) |
-| A theme's color palette | [Colors](https://lanterndesignsystem.netlify.app/?path=/story/foundations-colors--palette). Pick a theme in the toolbar. |
-| How a component responds, on any screen | [Button, Try it out](https://lanterndesignsystem.netlify.app/?path=/story/components-button--try-it-out) |
-| How a component meets accessibility | [Button, Accessibility](https://lanterndesignsystem.netlify.app/?path=/story/components-button--accessibility) |
-| What makes each theme different | [Themes](Themes) |
-| How the pieces fit together | [How it fits together](Architecture) |
-| Why something was built the way it was | [Decisions](Decisions) |
-| Where it's going | [Roadmap](Roadmap) |
+| Spotlight | After Graduation |
+| Sunrise | Life Hub |
+| Fireside | The Designer Toolkit |
 
-## Where Lantern stands
+## Current Work
 
-The base, the core components and the plan are built, and every component has its own page in Storybook. Three themes run on the same base today.
-
-## What's next
-
-More components and more themes, added over time, so every new project starts from a working system instead of a blank page.
+* **Component Library** Storybook is live with 19 component pages and a Settings pattern, all built on React Aria.
+* **Uability** Installing gets lighter from v0.4.0.** Apps install a small release file instead of the whole repo.
 
 ## Links
 
-| What | Where |
+| Feature | Link |
 | --- | --- |
-| Storybook | [lanterndesignsystem.netlify.app](https://lanterndesignsystem.netlify.app/) |
-| Every task | [Issues](https://github.com/sharonlafleur1984/lantern-design-system/issues) |
+| Component Library | [Storybook](https://lanterndesignsystem.netlify.app/) |
+| Decision Log | [Decisions](Decisions) |
+| What's next? | [Roadmap](Roadmap) |
+| Task Log | [Issues](https://github.com/sharonlafleur1984/lantern-design-system/issues) |
+| Wiki Documentation | [sharonlafleur1984/lantern-design-system](https://github.com/sharonlafleur1984/lantern-design-system) |
 | Code (private) | [sharonlafleur1984/lantern-code](https://github.com/sharonlafleur1984/lantern-code) |
