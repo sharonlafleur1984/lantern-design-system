@@ -1,6 +1,6 @@
 # Decisions
 
-**Last updated:** November 19, 2026
+**Last updated:** December 5, 2026
 
 Newest first.
 
@@ -12,6 +12,7 @@ When a later decision replaces all or part of an earlier one, the earlier row an
 
 | ID | Date | Decision |
 |---|---|---|
+| D87 | Dec 5, 2026 | Component page controls: segmented sets, a "Preview as" menu for device settings, and Background on the preview |
 | D86 | Dec 5, 2026 | Five surfaces, from Solid to Glass, each with a light and a dark version; contrast is fixed by stepping up a surface; the only placement rule is never glass on glass |
 | D85 | Nov 18, 2026 | A new component's design starts in Figma; when Figma and code differ, Sharon picks which is right |
 | D84 | Nov 18, 2026 | Text field and Number field: React Aria's fields with one shared look |
@@ -96,6 +97,24 @@ When a later decision replaces all or part of an earlier one, the earlier row an
 | D1 | Sep 26, 2026 | Structure taken from the Life Hub Library |
 
 ## Decisions
+
+<details>
+<summary><b>D87 · Dec 5, 2026:</b> Component page controls: segmented sets, a "Preview as" menu for device settings, and Background on the preview</summary>
+
+- **Decided by:** Sharon, on Dec 5, 2026, after finding the controls hard to read ("hard for me as a user to navigate... so i can better see what the current state is and easily switch between all the options") and the device settings confusing in two places. She asked for push-back on putting everything in the header, then approved the result: "ok, implement all those changes."
+- **The rules:**
+  - The controls above Try it out hold only the component's own settings (Variant, Style, Size, State), each as one segmented set with the current choice selected. "Show all" is its own toggle, apart from the set.
+  - Device settings leave the controls. Try it out has one "Preview as" menu with profiles: Default, Low vision, Motion sensitive, Reduced transparency, and Custom, which opens the four device settings.
+  - Background (and Marble, where a theme has art) sits on the preview's corner, next to what it changes.
+  - The hint under the preview says: "Hover the component to see its tokens in the side panel's Format tab. Click it to keep them there."
+  - The React Aria link moves to the name card at the top right.
+- **Why:** the old controls mixed the component's settings with settings for the whole page, so the current state was hard to see and device settings showed in two places. A profile names the reason someone changes those settings, so a reviewer picks one thing instead of four.
+- **Considered:** all page-wide settings in the Try it out header. Too many for one row, and it pushed the preview down.
+- **Updates D65:** device settings move from the controls to "Preview as", and Background moves to the preview.
+- **Code:** [lantern-code #194](https://github.com/sharonlafleur1984/lantern-code/pull/194)
+- **Issue:** [#123](https://github.com/sharonlafleur1984/lantern-design-system/issues/123)
+
+</details>
 
 <details>
 <summary><b>D86 · Dec 5, 2026:</b> Five surfaces, from Solid to Glass, each with a light and a dark version; contrast is fixed by stepping up a surface; the only placement rule is never glass on glass</summary>
@@ -451,6 +470,7 @@ When a later decision replaces all or part of an earlier one, the earlier row an
 - **Why:** reviewing meant scrolling to a bottom panel and hunting for controls. Everything now sits next to what it changes.
 - **Updates D52 and D50.** Mockup: [Lantern quick edit mockup](https://claude.ai/artifact/H2BdEXyWwwRpCdgJoJ3gJt) (private).
 - **Updated by D74:** the side panel follows the mouse; a click pins.
+- **Updated by D87:** device settings move to a "Preview as" menu, and Background moves onto the preview.
 - **Code:** [lantern-code #148](https://github.com/sharonlafleur1984/lantern-code/pull/148)
 - **Issues:** [#45](https://github.com/sharonlafleur1984/lantern-design-system/issues/45), [#46](https://github.com/sharonlafleur1984/lantern-design-system/issues/46), [#47](https://github.com/sharonlafleur1984/lantern-design-system/issues/47), [#48](https://github.com/sharonlafleur1984/lantern-design-system/issues/48), [#81](https://github.com/sharonlafleur1984/lantern-design-system/issues/81)
 
