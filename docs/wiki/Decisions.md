@@ -1,6 +1,6 @@
 # Decisions
 
-**Last updated:** December 5, 2026
+**Last updated:** November 19, 2026
 
 Newest first.
 
@@ -12,7 +12,17 @@ When a later decision replaces all or part of an earlier one, the earlier row an
 
 | ID | Date | Decision |
 |---|---|---|
-| D86 | Dec 5, 2026 | Two glasses, dark and light, picked by contrast; the only placement rule is never glass on glass |
+| D86 | Dec 5, 2026 | Five surfaces, from Solid to Glass, each with a light and a dark version; contrast is fixed by stepping up a surface; the only placement rule is never glass on glass |
+| D85 | Nov 18, 2026 | A new component's design starts in Figma; when Figma and code differ, Sharon picks which is right |
+| D84 | Nov 18, 2026 | Text field and Number field: React Aria's fields with one shared look |
+| D83 | Nov 18, 2026 | Switch: a Glass look, the control label type, one motion, and three label positions |
+| D82 | Nov 18, 2026 | Text on art is ink on art with a letter halo, never a patch |
+| D81 | Nov 17, 2026 | Glass light is a crisp edge, and with the light off the rim holds still |
+| D80 | Nov 16, 2026 | Where clear glass fails contrast, use frosted; until it's built, each failure is a listed known gap (replaced by D86) |
+| D79 | Nov 16, 2026 | Checks run on the Mac, not GitHub Actions; screenshots don't block a merge |
+| D78 | Nov 12, 2026 | Icons: a color of their own, an extra small size, and a control's icon sized by its label |
+| D77 | Nov 12, 2026 | Lantern uses the Figma library's names for colors, borders and icons, with the same values |
+| D76 | Nov 12, 2026 | 1rem is 16px again |
 | D75 | Nov 12, 2026 | Truncation: labels in fixed-size places end in an ellipsis with the full text kept; numbers are never cut |
 | D74 | Oct 21, 2026 | Try it out's side panel follows the mouse: hovering a part shows it, a click pins it |
 | D73 | Oct 20, 2026 | Shadows: one light casts every shadow, at one of three heights; the static shadow tokens retire |
@@ -20,7 +30,7 @@ When a later decision replaces all or part of an earlier one, the earlier row an
 | D71 | Oct 20, 2026 | Six contrast fixes: each gap takes the nearest color that passes, three of them Sharon's own picks |
 | D70 | Oct 20, 2026 | Light and glass rules: glass bends everywhere, one light per page, and the light takes its color from what it falls on |
 | D69 | Oct 20, 2026 | Every surface wears the glass edge by default, lit by the page's light |
-| D68 | Oct 20, 2026 | The icon set is Lucide, behind an Icon component |
+| D68 | Oct 20, 2026 | The icon set is Lucide, behind an Icon component (partly replaced by D78) |
 | D67 | Oct 19, 2026 | The paint bucket goes; the Background menu under Try it out replaces it |
 | D66 | Oct 19, 2026 | Compare all: one orb moves across the stacked themes |
 | D65 | Oct 19, 2026 | The component page: theme tabs, controls above Try it out, and a side panel with Details and Format |
@@ -76,7 +86,7 @@ When a later decision replaces all or part of an earlier one, the earlier row an
 | D11 | Oct 4, 2026 | Big spaces shrink to about two thirds on phones; new layout-title-gap |
 | D10 | Oct 3, 2026 | Label styles named by purpose: label and label-meta |
 | D9 | Oct 3, 2026 | Two link levels, set in the skeleton, colored by each theme |
-| D8 | Oct 3, 2026 | Storybook is the source of truth, guarded by a token lock and visual tests |
+| D8 | Oct 3, 2026 | Storybook is the source of truth, guarded by a token lock and visual tests (partly replaced by D85) |
 | D7 | Oct 3, 2026 | Each theme sets its own text sizes, and headings shrink on phones |
 | D6 | Sep 27, 2026 | Life Hub glass is for controls only (replaced by D20) |
 | D5 | Sep 26, 2026 | After Graduation is quiet by default: color only communicates |
@@ -88,18 +98,173 @@ When a later decision replaces all or part of an earlier one, the earlier row an
 ## Decisions
 
 <details>
-<summary><b>D86 · Dec 5, 2026:</b> Two glasses, dark and light, picked by contrast; the only placement rule is never glass on glass</summary>
+<summary><b>D86 · Dec 5, 2026:</b> Five surfaces, from Solid to Glass, each with a light and a dark version; contrast is fixed by stepping up a surface; the only placement rule is never glass on glass</summary>
 
-- **Decided by:** Sharon, first on Oct 18, 2026 in the designer toolkit's plan, and again on Dec 5, 2026, after the "only on art" rule kept coming back in new sessions.
-- **Decision:** each theme has two glasses: a dark glass (dark tint, light text) and a light glass (light tint, dark text). The one that passes against what is behind it shows: text 4.5:1, edge 3:1.
-- **Checked in tests:** the browser can't read the pixels behind glass, so the check runs in tests for every known background (each page, panel and art surface, in every theme and mode). Each background then names its glass in tokens.
-- **Over something unknown,** like a prototype inside the designer toolkit, a component is told which glass to use, with a safe default.
-- **The only placement rule:** never glass on glass. Contrast is fixed by picking the glass, never by limiting where glass goes.
-- **Why:** D64 came from a contrast problem (white-on-white glass buttons in light mode) and was written down as a placement rule. Sessions kept bringing that rule back because D64's row still read as current. This entry records the contrast fix as a contrast fix.
-- **Builds on:** D70 (glass is see-through wherever it is) and D55 (never glass on glass). Replaces the rest of D64's plain-page rule.
-- **Open:** D80 (on the unmerged `claude/decisions-backfill` branch) says "where clear glass fails, use frosted." Whether the dark and light glass are frosted glass, or a separate pick, is for Sharon to decide when she reviews D76 to D85.
-- **Number:** D76 to D85 are taken by the backfill branch, so this entry is D86.
-- **Code:** not built yet. Today each theme has one glass text color, `button.glass-ink`.
+- **Decided by:** Sharon, on Dec 5, 2026, from the Surfaces page of the Figma library, after the "only on art" rule kept coming back in new sessions. A first version on Oct 18 (a dark and a light glass, picked by contrast) is replaced by this one.
+- **The rules:**
+  - Five surfaces, from most solid to most see-through: Solid, Frosted thick, Frosted regular, Frosted thin, Glass. Their names match the Figma library (`surface/solid-default`, `surface/frosted-thick`, `surface/frosted-regular`, `surface/frosted-thin`, `surface/glass-clear`), each with its elevation style.
+  - Each surface has a light and a dark version, and it follows the mode.
+  - When text on a surface fails contrast (text 4.5:1, edge 3:1), step up to the next, more solid surface until it passes.
+  - Never limit where a surface can go. The only placement rule: never glass on glass.
+- **Why:** D64 came from a contrast problem (white-on-white glass buttons in light mode) and was written down as a placement rule. Sessions kept bringing that rule back because D64's row still read as current. This entry fixes contrast as a contrast problem, the way the Figma library already does.
+- **Replaces:** D80, and the rest of D64's plain-page rule. Builds on D70 (glass is see-through wherever it is) and D55 (never glass on glass).
+- **Code:** not built yet. Lantern has one Frosted today; Frosted thin and thick are still to come.
+
+</details>
+
+<details>
+<summary><b>D85 · Nov 18, 2026:</b> A new component's design starts in Figma; when Figma and code differ, Sharon picks which is right</summary>
+
+- **Decided by:** Sharon, while checking the Figma library against the code: "sometimes lantern is right so i should be able to pick which one is right one or the other or none."
+- **The rules:**
+  - Code and Storybook stay the source of truth for anything already built.
+  - The one exception is a new component design. Figma leads until Sharon approves it there, then the code is built to match it and becomes the source of truth again.
+  - When a check finds Figma and the code looking different, it fails and asks Sharon. She picks Figma or the code, and the other side is changed to match. If she picks neither, both stay as they are until she approves a new design.
+- **Why:** Sharon signs off on how things look in Figma. Code built from an older picture drifted from what she approved, and nothing told her.
+- **Code:** the "source of truth" rule in lantern-code's [`AGENTS.md`](https://github.com/sharonlafleur1984/lantern-code/blob/main/AGENTS.md), added in [lantern-code #189](https://github.com/sharonlafleur1984/lantern-code/pull/189).
+- **Confirmed** by Sharon on Dec 5, 2026, after the Nov 19 backfill.
+
+</details>
+
+<details>
+<summary><b>D84 · Nov 18, 2026:</b> Text field and Number field: React Aria's fields with one shared look</summary>
+
+- **Decided by:** Sharon, approving the Figma designs the code mirrors. No quote is recorded.
+- **The rules:**
+  - Text field has a label and a box around the input. The box has the glass edge with a 3:1 line, and hover, focus and invalid share one treatment.
+  - It also has help text with an optional info icon, the error shown in place while the field is invalid, and a required mark.
+  - It comes in Solid, Glass and Frosted, single or multiple lines, with a trailing action slot.
+  - New base token: `control.height.multiline` (80px).
+  - Number field uses the same box. Its stepper buttons are two small icon-only tertiary Buttons at the end of the box. They're named after the label, out of the tab order, and turn off at the minimum and maximum.
+  - `hideStepper` leaves the steppers out. Read-only shows the value as plain text.
+- **Why:** so every field looks and works the same, on React Aria's fields.
+- **Frosted** here means Frosted regular until Frosted thin and thick are built (D86).
+- **Code:** [lantern-code #186](https://github.com/sharonlafleur1984/lantern-code/pull/186) (fixes [#58](https://github.com/sharonlafleur1984/lantern-design-system/issues/58)) and [lantern-code #187](https://github.com/sharonlafleur1984/lantern-code/pull/187).
+- **Confirmed** by Sharon on Dec 5, 2026, after the Nov 19 backfill.
+
+</details>
+
+<details>
+<summary><b>D83 · Nov 18, 2026:</b> Switch: a Glass look, the control label type, one motion, and three label positions</summary>
+
+- **Decided by:** Sharon. On the knob: neutral when off, not the disabled colors.
+- **The rules:**
+  - The Glass Switch has a clear track. The knob shows the state: primary when on, a neutral color when off. The off knob never uses the disabled colors, so off doesn't read as unavailable.
+  - The label uses the control label type, the same as Button's.
+  - The knob's slide and every color change share the base duration and the move easing. With Reduce motion they're instant.
+  - The label sits right (the default), left or on top.
+- **Why:** so Switch matches Button, and off never reads as unavailable.
+- **Corners:** the track and knob follow the theme's roundness (D49).
+- **Code:** [lantern-code #185](https://github.com/sharonlafleur1984/lantern-code/pull/185).
+- **Confirmed** by Sharon on Dec 5, 2026, after the Nov 19 backfill.
+
+</details>
+
+<details>
+<summary><b>D82 · Nov 18, 2026:</b> Text on art is ink on art with a letter halo, never a patch</summary>
+
+- **Decided by:** Sharon, after trying a blurred patch behind the words the same day. No quote is recorded.
+- **The rules:**
+  - Text on art uses `color.ink.on-art` with a halo that hugs the letters: `material.on-art` tint, halo-near and halo-far.
+  - The halo is dark in every mode, because ink on art never flips.
+  - It still reaches 4.5:1, tested on pure white and pure black art in every theme and mode.
+  - Icon-only buttons get no halo. It goes only behind words.
+- **Why:** a patch read as a smudge and clipped into hard edges in tight rows, like the ruler. A halo reads as natural light and works inside glass.
+- **Replaces:** the patch's blur, spread and solid tokens.
+- **Longer text:** for more than a short label, or on very busy art, put the text on a surface instead (D86).
+- **Code:** [lantern-code #185](https://github.com/sharonlafleur1984/lantern-code/pull/185).
+- **Confirmed** by Sharon on Dec 5, 2026, after the Nov 19 backfill.
+
+</details>
+
+<details>
+<summary><b>D81 · Nov 17, 2026:</b> Glass light is a crisp edge, and with the light off the rim holds still</summary>
+
+- **Decided by:** Sharon, matching the light-off glass she approved in Figma. No quote is recorded.
+- **The rules:**
+  - The inner highlight is a crisp 1px line, not a wide wash.
+  - The rim is brightest where the light lands and fades smoothly, with no cut-off halo. Edge light never drops below about half, so far surfaces stay lit.
+  - Light off (`data-lighting="off"`, which can also be set on a single surface) keeps the glass rim and shade, lit from a fixed light.
+  - With the light off there is no rim glow: a faint line, a 1px top highlight and a shadow straight down. Only the lens steps aside.
+  - With the light off, only buttons keep the fixed rim. Groups and cards rest without one, and fields keep just their 3:1 line.
+- **Why:** the old highlight fogged the lit edge, so the light read as haze. Light off needed to match the approved design instead of rules invented in code.
+- **Replaces:** the `glass.rest` tokens and the made-up button rim, field line, highlight and bevel tokens.
+- **With D69:** D69's glass edge on every surface applies while the light is on. Light off is the calmer look Sharon approved, so cards and groups rest without a rim then.
+- **Code:** [lantern-code #184](https://github.com/sharonlafleur1984/lantern-code/pull/184) and [#185](https://github.com/sharonlafleur1984/lantern-code/pull/185).
+- **Confirmed** by Sharon on Dec 5, 2026, after the Nov 19 backfill.
+
+</details>
+
+<details>
+<summary><b>D80 · Nov 16, 2026:</b> Where clear glass fails contrast, use frosted; until it's built, each failure is a listed known gap</summary>
+
+- **Replaced by D86:** when text fails contrast, step up to the next, more solid surface (Frosted thin, regular, thick, then Solid) until it passes. The known-gaps list under #99 stays until those surfaces are built.
+- **Decided by:** Sharon, as recorded in the commit: "where clear glass fails, use frosted."
+- **The rules:**
+  - Clear glass that can't reach the contrast it needs switches to frosted.
+  - Until frosted has a frost dark enough for the light ink, each failing check is listed as a known gap under [#99](https://github.com/sharonlafleur1984/lantern-design-system/issues/99).
+  - A gap fails loudly once it's fixed, so it gets taken off the list.
+- **Why:** D70 made glass see-through on plain pages too. Spotlight's and Fireside's glass ink is light, so their glass text on a light page was about 1:1, and every push failed.
+- **Code:** [lantern-code #181](https://github.com/sharonlafleur1984/lantern-code/pull/181) (D70's glass everywhere) and [#183](https://github.com/sharonlafleur1984/lantern-code/pull/183).
+- **Confirmed** by Sharon on Dec 5, 2026, after the Nov 19 backfill.
+
+</details>
+
+<details>
+<summary><b>D79 · Nov 16, 2026:</b> Checks run on the Mac, not GitHub Actions; screenshots don't block a merge</summary>
+
+- **Decided by:** Sharon. No quote is recorded.
+- **The rules:**
+  - lantern-code runs no GitHub Actions.
+  - Lint, types and tests run before each push. Screenshots and accessibility run by hand with `npm run test:visual` and `npm run test:a11y`. Releases run with `npm run release`.
+  - Approving new screenshots is optional. The `visual` check is no longer required to merge.
+- **Why:** Actions minutes cost money, and a workflow that can't start shows up as a failed check.
+- **Code:** [lantern-code #179](https://github.com/sharonlafleur1984/lantern-code/pull/179) and [#180](https://github.com/sharonlafleur1984/lantern-code/pull/180).
+- **Confirmed** by Sharon on Dec 5, 2026, after the Nov 19 backfill.
+
+</details>
+
+<details>
+<summary><b>D78 · Nov 12, 2026:</b> Icons: a color of their own, an extra small size, and a control's icon sized by its label</summary>
+
+- **Decided by:** Sharon, from the Figma library's icon tokens. No quote is recorded.
+- **The rules:**
+  - Icon reads `--icon-color`, falling back to `--icon-default`, instead of taking the text color. Button, Tag, Select and the Settings arrows set it. Icon tile and Action tile keep the text color.
+  - Button's icon slot sets the icon color, so a plain SVG in it follows the icon tone too.
+  - There's a new extra small size: `--icon-size-xsmall` (12px).
+  - An icon beside a label is sized by the label: `--control-label-icon-size-small`, `-medium` and `-large` are 12, 16 and 16px.
+  - An icon on its own is sized by the control: `--control-icon-size-*` are 16, 20 and 24px.
+- **Why:** so icons match the Figma library and line up with the text beside them.
+- **Code:** [lantern-code #176](https://github.com/sharonlafleur1984/lantern-code/pull/176).
+- **Confirmed** by Sharon on Dec 5, 2026, after the Nov 19 backfill.
+
+</details>
+
+<details>
+<summary><b>D77 · Nov 12, 2026:</b> Lantern uses the Figma library's names for colors, borders and icons, with the same values</summary>
+
+- **Decided by:** Sharon. No quote is recorded.
+- **The rules:**
+  - The library's names become aliases of the tokens that already exist, with the same values.
+  - The names are defined once in `tokens/aliases/` and loaded last, so no existing value moves. Each name is the Figma path joined with hyphens.
+  - Components, stories and tests read the new names.
+  - Nothing is removed. `ink-primary` and `accent-text` keep their old meaning until the breaking step.
+  - The secondary Button's edge moves from the faint divider, which is under 3:1, to `--border-primary`. A new `outlineColor` option gives it a neutral edge.
+- **Why:** one name for one color, so Figma and code say the same thing.
+- **Next:** the old names retire in the next breaking release, so each color has one name. Apps move to the new names first.
+- **Code:** [lantern-code #173](https://github.com/sharonlafleur1984/lantern-code/pull/173), [#175](https://github.com/sharonlafleur1984/lantern-code/pull/175) and [#176](https://github.com/sharonlafleur1984/lantern-code/pull/176).
+- **Confirmed** by Sharon on Dec 5, 2026, after the Nov 19 backfill.
+
+</details>
+
+<details>
+<summary><b>D76 · Nov 12, 2026:</b> 1rem is 16px again</summary>
+
+- **Decided by:** Sharon. The change was made on Nov 3 and merged on Nov 12.
+- **The rule:** the base is back to 1rem = 16px. Body text size is set on `body`, not `html`.
+- **Why:** it's the standard in React Aria.
+- **Code:** [lantern-code #172](https://github.com/sharonlafleur1984/lantern-code/pull/172).
+- **Confirmed** by Sharon on Dec 5, 2026, after the Nov 19 backfill.
 
 </details>
 
@@ -233,6 +398,7 @@ When a later decision replaces all or part of an earlier one, the earlier row an
 <details>
 <summary><b>D68 · Oct 20, 2026:</b> The icon set is Lucide, behind an Icon component</summary>
 
+- **Replaced in part by D78:** icons have a color of their own instead of the text color, and their sizes follow the label beside them or the control they sit in.
 - **Decided by:** Sharon ("lucide is my pick as well"), from three options shown as pictures: Lucide, Phosphor and Tabler.
 - **Decision:** Lantern's icons come from [Lucide](https://lucide.dev/icons), a free set of about 1,600 icons, through one Icon component. A part asks for an icon by Lantern's name (`settings`, `warning`, `chevronDown`) and never draws its own; the set lists only the names Lantern uses.
 - **Why:** it's the closest to the line icons Lantern already drew by hand, with the same 24px grid, 2px line and round ends. React Aria's own docs use it, and it's the most actively maintained of the three.
@@ -293,7 +459,7 @@ When a later decision replaces all or part of an earlier one, the earlier row an
 <details>
 <summary><b>D64 · Oct 18, 2026:</b> Glass is see-through only on art; on a plain page it's Solid with a glass edge</summary>
 
-- **Replaced in part by D70:** glass is see-through wherever it is, on art and on a plain page alike. The "only on art" rule and `BackdropContext` no longer apply. Which glass shows, dark or light, is D86.
+- **Replaced in part by D70:** glass is see-through wherever it is, on art and on a plain page alike. The "only on art" rule and `BackdropContext` no longer apply. How contrast is fixed is D86.
 - **Decided by:** Sharon, reviewing Spotlight's Button page in light mode, where glass buttons were white on white: "If it's a light background then use border and shadow controls for glass with the fill maintaining the solid fills and focus behavior… Text always 4.5:1, edge 3:1, checked in tests for every theme and mode. Same for dark mode."
 - **On art** (Spotlight's header and its wheel, Sunrise's marble, a story's art), glass is see-through, as before. A container with art says so with `BackdropContext` (`'art'`); the page shell's header does. Anywhere else counts as a plain page, so glass is only see-through where the system knows art is behind it.
 - **On a plain page,** light or dark, a glass part keeps its Solid fill, text and focus ring, and still wears the glass: the same rim as on art, brightest where it faces the light with a glint where light leaves, and the shadow cast away from the light, both following the page's light. The rim's base line is `color-border-glass`, so the edge never fades out. Buttons, cards, tiles and action tiles do this; tags and toggle groups keep their Solid look.
@@ -978,6 +1144,7 @@ When a later decision replaces all or part of an earlier one, the earlier row an
 <details>
 <summary><b>D8 · Oct 3, 2026:</b> Storybook is the source of truth, guarded by a token lock and visual tests</summary>
 
+- **Replaced in part by D85:** a new component's design starts in Figma until Sharon approves it there, and when Figma and code differ, Sharon picks which is right.
 - **Decided by:** Sharon
 - **Decision:** Figma is for ideas; the exact rules live in code and Storybook. Two checks guard against drift: a token lock (every token value saved in the repo, any change shown and approved in the pull request) and visual tests (every story screenshotted at phone, tablet and desktop, compared with approved screenshots). The Life Hub Figma export test is retired; the token lock replaces it and covers both themes.
 - **Why:** the Figma test only covered Life Hub, and checked a frozen export instead of the system itself. After Graduation had no guard at all.
