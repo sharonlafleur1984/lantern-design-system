@@ -6,7 +6,7 @@ One page for the light and the glass: when a component is see-through, when it i
 
 Where the code stands (checked Dec 5, 2026): rule 2 is built, so glass is see-through on art and on a plain page alike. Select and Checkbox still have no Glass switch (rule 4). Rules 6, 7 and 8 weren't checked in this update.
 
-**The only placement rule is never glass on glass.** Glass is never limited to art or to certain pages. When glass text fails contrast, the fix is to pick the other glass (rule 10), never to keep glass off a background.
+**The only placement rule is never glass on glass.** Glass is never limited to art or to certain pages. When glass text fails contrast, the fix is to step up to a more solid surface (rule 10), never to keep glass off a background.
 
 ## The rules
 
@@ -22,7 +22,7 @@ Where the code stands (checked Dec 5, 2026): rule 2 is built, so glass is see-th
 7. **Each product has a visible source for its light. The Orb is the light wherever a person moves it.** At rest the light is the product's own source: the centre of Spotlight's wheel, Sunrise's Let's chat orb, and Fireside's logo. Fireside's glows with the warmer Fireside light and draws no orb. The source is dim by day and bright at night. The Orb is that same light the moment a person moves it: dragged in Storybook's glass stories, playgrounds and Try it out windows, and following the pointer on any product page when the setting is Follow. Then every surface answers the moving light instead of the resting source.
 8. **The light takes its color from what it falls on.** A lamp on a white wall shows as the wall's own color made brighter, so the light is never a white picture laid on top. On art it brightens the pattern it falls on (D59). On a plain page it takes only the page's own tint and shows through strength and falloff: the rims it hits go brighter, the shadows it casts fall away from it, and nothing turns the theme's color. That is what makes it show on a white Spotlight page instead of vanishing. Two mocks that tinted the light with the theme's red read as "a light bulb with a filter" and were dropped.
 9. **Every component near the light reacts the same way, whatever the source.** Whether the light is the product's resting source, the time of day, the cursor or a dragged Orb, every surface near it lights the same way from the same tokens, by day and at night.
-10. **Two glasses, dark and light, picked by contrast (D86).** Each theme has a dark glass (dark tint, light text) and a light glass (light tint, dark text). The one that passes against what is behind it shows: text 4.5:1, edge 3:1. Tests check every known background in every theme and mode, and each background names its glass in tokens. Over something unknown, like a prototype in the designer toolkit, a component is told which glass to use, with a safe default. Not built yet.
+10. **Five surfaces, and contrast steps up a surface (D86).** Solid, Frosted thick, Frosted regular, Frosted thin and Glass, each with a light and a dark version that follows the mode. When text on a surface fails contrast (text 4.5:1, edge 3:1), step up to the next, more solid surface until it passes. Lantern has one Frosted today; thin and thick are still to come.
 
 ## Shadows
 
