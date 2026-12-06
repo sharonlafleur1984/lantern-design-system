@@ -6,6 +6,16 @@ Lantern is the design system behind my own products: one shared base of tokens a
 
 [Open Lantern in Storybook](https://lanterndesignsystem.netlify.app/)
 
+## The goal
+
+The goal was to create a single design system product that can share a single base, and allow for more shallow customizable themes to create fully customizable looks while keeping a solid foundation, and learnings from one look can flow easily into another. That makes every product faster to build, more consistent and accessible by default.
+
+## How I know it's working
+
+- All three products build on the base.
+- A fix made once in the base reaches every product.
+- Every theme passes the contrast checks automatically.
+
 ## How Lantern is built
 
 - **Tokens first.** Color, type, space, radius and motion are tokens in a shared base. Each theme changes the look, never the structure.
